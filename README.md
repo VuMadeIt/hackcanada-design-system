@@ -1,10 +1,20 @@
 # Hack Canada's Library
 
+[![CI](https://github.com/VuMadeIt/hackcanada-design-system/actions/workflows/ci.yml/badge.svg)](https://github.com/VuMadeIt/hackcanada-design-system/actions/workflows/ci.yml)
+
 **[Try it → hackcanada-design-system.vercel.app](https://hackcanada-design-system.vercel.app)**
 
 35 components, tokens and motion, optimized for designers, engineers, and Claude.
 
 The rules, tokens and components behind the Hack Canada hacker dashboard: principles, UX laws, contrast, color, type, a strict rule-of-8 spacing scale, grid, motion, 35 documented components with live redlines patterns and micro-interactions.
+
+![The library's home page](docs/home.jpg)
+
+## The problem
+
+Hack Canada needed a landing page and a hacker dashboard that look like one product. This library is the one place that says what a button, a gap or an animation should be, and a lint check enforces the spacing.
+
+**Built with** Next.js 15, React 19, TypeScript, Tailwind CSS 4 and Motion.
 
 ## Run it
 
@@ -21,7 +31,7 @@ To build for GitHub Pages under a sub-path:
 NEXT_PUBLIC_BASE_PATH=/hackcanada-design-system npm run build
 ```
 
-`.github/workflows/pages.yml` does this on every push to `main`. Turn on Pages in the repo settings with "GitHub Actions" as the source.
+`.github/workflows/pages.yml` does this when you run it by hand. Turn on Pages in the repo settings with "GitHub Actions" as the source first. The live site is on Vercel.
 
 ## Rules in one breath
 
